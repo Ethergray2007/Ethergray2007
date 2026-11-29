@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="90" viewBox="0 0 640 90" role="img" aria-label="笔墨 · Tools">
+<title>笔墨 · Tools</title>
+<defs>
+
+<filter id="rough" x="-5%" y="-20%" width="110%" height="140%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="3" seed="7" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="6.5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="dry" x="-5%" y="-35%" width="110%" height="170%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.012 0.55" numOctaves="2" seed="3" result="s"/>
+  <feColorMatrix in="s" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.1 1.78" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in" result="c"/>
+  <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="9" result="n"/>
+  <feDisplacementMap in="c" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="stamp" x="-12%" y="-12%" width="124%" height="124%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed="4" result="t"/>
+  <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.25" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in"/>
+</filter>
+<filter id="blur8" x="-20%" y="-300%" width="140%" height="700%"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur14" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7DC0C2" stop-opacity="0"/>
+  <stop offset=".18" stop-color="#7DC0C2" stop-opacity=".95"/>
+  <stop offset=".78" stop-color="#7DC0C2" stop-opacity=".75"/>
+  <stop offset="1" stop-color="#7DC0C2" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<style>
+@font-face{font-family:'MSZ';src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'Cinzel';src:url(data:font/woff2;base64,d09GMgABAAAAAAOQABAAAAAABlAAAAM1AAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgTYcKgZgP1NUQVQcAEwRCAqEdIQSATYCJAMYCw4ABCAFOAcgDAcbyARRlC7KGQA/DnKyS1PyFhrng1N4LDYKkuMoJpamHKGS8/Bk933nVteo530Rkay1IjLdjAyhJARUg3aZtM79daI5Ck4KYAQ1ycPkCa4JwOlvvj5rcAppZnPbPh+bFkjACQb08s4D68LxB32j7Ns1UWdqiC+6HypG/QmBBiAJIQuB2nBTpUVLVm3S8dT+S2d0lKEUgTh5+MIZrQiELGmV1IYKDRmhq/D/lMuzktkyFlgna6J8q4XyFZSf0IXyR/mV8izlX3aGvEio3sYEqATm1JFGI70t21JOzyV/TaR7BsHKObHH1BhPyRX2ngz1vlVeq47+r2KhcWlFQPya3sZgxmfRKtAdkK48euxSJJBQobtKoLtsNmqtkmSVtTZ5rRRg3MaTllfKS+X5skYAIEQpOiE0gwa64QMiATKgWZK0ipxb67ru3HlqdtBMx8Mbe/NkxBo5gRHBm5AZubwcFABQFBJI1oT2oo5VVIghpHyCAhhDvMx/kpyfe3ZW44uLKLy83N1G5zS2a3xue98/SXZ2XuHZhAoNhNtWFDYvnAu3tA7HdgwOCrU/W+cs3WvbZdJwy+KFWO/l5WZ+FNEZsQbjili88OZV3djKl+zNRbCJ29vbVyh4IoBOmF4GgBtG88wO5b0Tr8LCNYqsgILlt6XlrLeLmthE5DxaNN5Z0p3mIK1h/bOUstwdAZqgNSeTAnObdV9AQ+su2t/gkAEBMwfJw/67B+PPRjqPLqYMYTDUmnA642ZcH3LIaBs72XZAfUjLtiW5Ja/WsjcyNLQ2Qr25XlqvwTKrxJh23hAdq9/A+JL04r9r4tRU8HRXDTh2tNAWfTVdcS/rraKm5uqr8sDJEtEDFM0vZL2RWMlGy0ZJRtbRcv8BVcB0kUzEy/pI6M3crfRpd2yvgRU5+t7IGY3lPD0yBQ0RdwWFrMJbaAkJagPAdQKJl+7vaLS30/zfWqvqS/h4z9P88MWUtSudy8/V9PQ5miUQ/G15fwWq04SwPUhz/Gpq2mJytd/sNNj0dI/OPjJSoNlsrSDIWjJQJXKbpCMYxIM1dLTBYUdddsp+F2x12HFHHXNJBZQnTaXN1+P/9udzNQAA) format('woff2');}
+@keyframes draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.stroke{animation:draw 1.3s .2s cubic-bezier(.4,.1,.2,1) both}
+@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.t{animation:fade .85s ease-out both}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+<g class="t">
+  <g transform="translate(224.6 43.0) rotate(-5)"><g class="s" filter="url(#stamp)"><rect x="-15.0" y="-15.0" width="30.0" height="30.0" rx="3.6" fill="#D64C3F"/><rect x="-12.4" y="-12.4" width="24.9" height="24.9" rx="2.1" fill="none" stroke="#0D1117" stroke-width="1.08" opacity=".88"/><text x="0" y="7.5" text-anchor="middle" font-family="MSZ" font-size="19.8" fill="#0D1117">器</text></g></g>
+  <text x="253.6" y="55" font-family="MSZ" font-size="38" letter-spacing="6" fill="#9BD8DA">笔墨</text>
+  <circle cx="347.6" cy="46" r="2.2" fill="#D64C3F" opacity=".75"/>
+  <text x="359.6" y="52" font-family="Cinzel" font-size="15" letter-spacing="4.5" fill="#8E98A4">TOOLS</text>
+</g>
+<path class="stroke" d="M135.0,74.2 L140.8,73.6 L146.6,73.4 L152.3,73.8 L158.1,73.4 L163.9,73.2 L169.7,72.9 L175.5,72.7 L181.2,72.5 L187.0,72.6 L192.8,72.5 L198.6,72.3 L204.4,72.1 L210.2,72.2 L215.9,72.1 L221.7,72.1 L227.5,72.3 L233.3,71.7 L239.1,72.2 L244.8,71.6 L250.6,71.8 L256.4,72.0 L262.2,71.6 L268.0,71.4 L273.8,71.3 L279.5,71.7 L285.3,71.8 L291.1,71.4 L296.9,71.6 L302.7,71.3 L308.4,71.6 L314.2,71.4 L320.0,71.3 L325.8,71.6 L331.6,71.7 L337.3,72.1 L343.1,71.8 L348.9,72.1 L354.7,71.9 L360.5,72.0 L366.2,72.4 L372.0,72.1 L377.8,72.3 L383.6,72.5 L389.4,72.7 L395.2,72.5 L400.9,72.6 L406.7,72.9 L412.5,73.1 L418.3,73.6 L424.1,73.0 L429.8,73.4 L435.6,73.8 L441.4,74.0 L447.2,74.1 L453.0,74.2 L458.8,74.4 L464.5,74.6 L470.3,74.2 L476.1,74.4 L481.9,74.5 L487.7,74.4 L493.4,74.1 L499.2,74.4 L505.0,74.3 L505.0,74.9 L499.2,74.5 L493.4,74.8 L487.7,74.5 L481.9,74.8 L476.1,74.5 L470.3,75.1 L464.5,74.9 L458.8,75.1 L453.0,74.7 L447.2,74.9 L441.4,74.8 L435.6,75.1 L429.8,75.2 L424.1,75.0 L418.3,74.9 L412.5,75.4 L406.7,75.4 L400.9,75.2 L395.2,74.9 L389.4,75.1 L383.6,75.1 L377.8,75.1 L372.0,75.1 L366.2,75.1 L360.5,74.8 L354.7,75.4 L348.9,75.5 L343.1,74.9 L337.3,74.9 L331.6,75.4 L325.8,75.1 L320.0,75.1 L314.2,75.0 L308.4,75.4 L302.7,75.5 L296.9,75.3 L291.1,75.1 L285.3,75.3 L279.5,75.7 L273.8,75.5 L268.0,75.6 L262.2,75.8 L256.4,75.4 L250.6,75.7 L244.8,75.9 L239.1,75.7 L233.3,75.4 L227.5,75.8 L221.7,75.9 L215.9,75.9 L210.2,75.9 L204.4,75.9 L198.6,76.2 L192.8,75.6 L187.0,76.1 L181.2,75.7 L175.5,75.6 L169.7,76.0 L163.9,75.7 L158.1,75.6 L152.3,75.4 L146.6,75.2 L140.8,75.4 L135.0,75.1 Z" fill="url(#g)" filter="url(#dry)"/>
+</svg>

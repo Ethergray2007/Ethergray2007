@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="52" viewBox="0 0 186 52" role="img" aria-label="X / TWITTER">
+<title>X / TWITTER</title>
+<defs>
+
+<linearGradient id="lacq" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#1E2A31"/>
+  <stop offset="1" stop-color="#161E24"/>
+</linearGradient>
+</defs>
+<style>
+
+@font-face{font-family:'Cinzel';src:url(data:font/woff2;base64,d09GMgABAAAAAAT4ABAAAAAACOwAAAScAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgXgcKgZgP1NUQVQcAGQRCAqJKIdNATYCJAMkCxQABCAFOAcgDAcb6QZRlE7OTBQ/E7I5xXVKOtqpJVhaQm3DkBx554tVx+Dp2+93Z3fe8/8dSa6VbKqZlglNtJMCnE5ynv/nhvf/IsgggSiQ8iSgnROMbCQ744Ht+KZ7P4+nvZ+O7zeZ3U5C14E6qDsnBxm5Czc1/5fTW6u1MI0ozayO2tPXAikOswQDWtN+PZ9AY2IW0MLAONtsnCxWYCDEJiGpLPz2+XTHCIgBgCGEQwgIVelg5u7BSZL72uUxSQr4/48A2bbOj/GBAKEMnxHqJfIUOBqUqNKgjSEsDwgv9zry+vXqWMrnaOKqYAxSMG2XyyGq/1+gS15GGojKc/H/LkdzNY+AUAfFEi6GUQKUYTk6j5xlaHnDGnVkcZV00r7pBQfmRnIYaEVWOsoZ9AX/f+W2vMJkdrjwHwMOVqdRI9/e4yh7+258AvIAwBw7u5fCAGCABXkWEjUKlpZmQZlWXfqMmzR71ujQzHPzyY3syc5szIasI2RXQvKfBhABgCxohFyQNwDoMDHicPhcHoEC9rVuGGpo7WSvqmrkThpqkExqSpOpbcyKHg+V61zEpACQ1MAxpkqGYcL16xZyQKLYR5YcyJbvJxLFId+0XDi+vVabJhBhv0kJztqHCp4QGlev6DZZRGfupftKKaAyocDzhN9jWEKFq2evwpArV6KXXjSauvbgQaOVe3dSQP7aOddp68Ss77KshAhLDZafPmwxfbb+tWuxy7bwqJg1i6YpBYFKeR6hIWJBIJYG2wMqgCNNoE8U+xa307UgMr4etuwB0CVk6tajVFZC8y5TsgsVcxYYorxEr0hWXDGDAUA2exUioaDgCX/ClMN5pwr2ZwH5FSV1WF80ZeZKZzPhGeedCkJysSJ75llKQZztW1/sMGHFDD35rHOIRCM3tID2ijP2sumzVgXueUNAbeA3e/rt6Z2iYiZ9Gi15JtFNk+pJM/567N3t65Vg6xH9p2y0HKnFTAsms0eexTyYaYH+12uRk3yYKfMx64v6ytMHD0lIR2DBOFqdcRCpRxsDC5gO8Q2ZdoOvo31Ci4nJxBDxacBrw13S9e5ax3o422Un+GetgO/KtSIu5IVPMMEs73S93em5srk8kfwpA5n0CwvKNsw2DOKYmIg4K8sJFiISFckmqwglMkKJx1hGiwOmQe+Onf12tokkDZJ667oJrPR/qajUu5CoSuHqaW5upun/+i9lJ9T5TB6pp9cXwWXryBWfXS7ev80VntWAjYvU1Q0a3zUPuaEqufTK49Dk3XKY3Guorl++tlw7YuB8XXU8h6AGBoULdow8EGwAaoB6qK5zHs45uGvi/l2NHWMHlLPAAn5AztJL5ay0+3p06qLYiaJvmRYceiOIQW/55tEIYmDLGwdOYL5FWXI45H157vGASchZRHFVks3YMzMJsdDpc0ntsWUAcA0BBg/TTt1LNIJ/aiL7AbwVzzMEvHvsv5ln+SB62ufBZQAIPizLi6GHTRSZFNQnz66irdpp6ytKlJd+8h19OG9rMd8XQEBgSQRA0DyjhCVjgJEEQfLDYknjtuy4cmjNuRlb9uzYdckC4H+ODii/JRn+ULoAAAAA) format('woff2');}
+</style>
+
+<rect x="1" y="1" width="184" height="50" rx="8" fill="url(#lacq)" stroke="#5F9EA0" stroke-width="1.3" stroke-opacity=".8"/>
+<rect x="4.5" y="4.5" width="177" height="43" rx="5.5" fill="none" stroke="#8FD0D2" stroke-width="0.6" stroke-opacity=".28"/>
+<rect x="175" y="8" width="4" height="4" rx="1" fill="#D64C3F" opacity=".9"/>
+<g transform="translate(22 14)" fill="#8FD0D2"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></g>
+<line x1="54" y1="14" x2="54" y2="38" stroke="#5F9EA0" stroke-width="0.9" stroke-opacity=".45"/>
+<text x="119" y="31" text-anchor="middle" font-family="Cinzel" font-size="12.5" letter-spacing="1.6" fill="#EFF3F6">X / TWITTER</text>
+</svg>

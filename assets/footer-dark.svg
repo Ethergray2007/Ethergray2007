@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="68" viewBox="0 0 640 68" role="img" aria-label="一画一世界 · 一帧一光阴">
+<title>一画一世界 · 一帧一光阴</title>
+<defs>
+
+<filter id="rough" x="-5%" y="-20%" width="110%" height="140%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="3" seed="7" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="6.5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="dry" x="-5%" y="-35%" width="110%" height="170%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.012 0.55" numOctaves="2" seed="3" result="s"/>
+  <feColorMatrix in="s" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.1 1.78" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in" result="c"/>
+  <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="9" result="n"/>
+  <feDisplacementMap in="c" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="stamp" x="-12%" y="-12%" width="124%" height="124%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed="4" result="t"/>
+  <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.25" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in"/>
+</filter>
+<filter id="blur8" x="-20%" y="-300%" width="140%" height="700%"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur14" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+
+<linearGradient id="fl" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7DC0C2" stop-opacity="0"/>
+  <stop offset="1" stop-color="#7DC0C2" stop-opacity=".6"/>
+</linearGradient>
+<linearGradient id="fr" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7DC0C2" stop-opacity=".6"/>
+  <stop offset="1" stop-color="#7DC0C2" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<style>
+@font-face{font-family:'MSZ';src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'Cinzel';src:url(data:font/woff2;base64,d09GMgABAAAAAAGQAA8AAAAAAxgAAAE5AAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKgZgP1NUQVQcADQRCAosSAE2AiQDCAsGAAQgBTgHIAwHGyoCaC4OzPOLzsiWjKR4Lj06QiXn4f/367fPefeLOGkWlQkJsyTuFaqFatZo4hkvDVYfKq9CWCAvtlOaX4lEjdzUF3b+cxa6wWlgAfCmgw06Y8SBLbrZQDp4yEIRSCY9i+OoQLdZ82Ll6o1bdCpQAwS6NSyWQOs/c/DKOZPMg5Ivc4c28lbuwIZSYp9mZKbEHK/wxWuvq9//71D9jisIiFZ+wCIphE6BUUBeP37iSgRIVBhVCYwqFqEoAq9reqheL0CImgGEBAWBXvQDCiB6d9/6FDc/99z+6MaHI4s4vLhMC5YKJPMb8g3Mv86q+gvf9t2bhD9LPtcInsR9tEsQfFe0NBKeCAwZLU1fNQRSL6HwAUjzKlG6pH4GcVivfpscddxVZxx0yXZHnXTcCVdUQL0m9zdR96rcBQAAAA==) format('woff2');}
+</style>
+
+<line x1="66" y1="34" x2="152" y2="34" stroke="url(#fl)" stroke-width="1.2"/>
+<text x="304.0" y="42" text-anchor="middle" font-family="MSZ, Cinzel" font-size="24" letter-spacing="4" fill="#8E98A4">一画一世界 · 一帧一光阴</text>
+<g transform="translate(486.0 34.0) rotate(-6)"><g class="s" filter="url(#stamp)"><rect x="-12.0" y="-12.0" width="24.0" height="24.0" rx="2.9" fill="#D64C3F"/><rect x="-9.6" y="-9.6" width="19.2" height="19.2" rx="1.7" fill="none" stroke="#0D1117" stroke-width="1.00" opacity=".88"/><text x="0" y="6.0" text-anchor="middle" font-family="MSZ" font-size="15.8" fill="#0D1117">夕</text></g></g>
+<line x1="510.0" y1="34" x2="590" y2="34" stroke="url(#fr)" stroke-width="1.2"/>
+</svg>

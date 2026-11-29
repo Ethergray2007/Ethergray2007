@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="52" viewBox="0 0 186 52" role="img" aria-label="GITHUB">
+<title>GITHUB</title>
+<defs>
+
+<linearGradient id="lacq" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#1E2A31"/>
+  <stop offset="1" stop-color="#161E24"/>
+</linearGradient>
+</defs>
+<style>
+
+@font-face{font-family:'Cinzel';src:url(data:font/woff2;base64,d09GMgABAAAAAAQYABAAAAAAB9AAAAO/AAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgS4cKgZgP1NUQVQcAEQRCAqIAIcCATYCJAMcCxAABCAFOAcgDAcbLAYgjsR0e4M8ijTFm3h42y//3HmzRbDAshWSUTaNB8UO5VZINq4VtvlKoAX1k/Gh96w3SVaThazcOT3IX0J7kH4hdv6vqRe9asAimM4sup4XRdkJTHA0rLT/pvu8VDkgmm02DmKfjGTqLrU9evcTgTZAEpIGIdBijDdmIT41F+qnVb3tUJfhkzF2UtfdDmVugywZhybJXDcbyimIJcpbALp8AnRD+Sz/AUB5AZTv8ldA+Q2VZtCIMGezCsSi53LC07DtBEfaMAZdl9NOphAKpLqphvVF4gje4QrWwfnLyStxEtHyqpv/5wCSJb00Q/xhZJGhpkJN41YfgHTd0NhLGLeFajnC0sA406BJk4Q5SfKK3JEnyF0qPyGXyveAtBUICrwGQiPowAjEGRAfAMjmHaFVTZPaVKbULXMcVddpjzDKivYpqC+bKnjJvXuYPHnV9pz5zLt3KRVWC4SXPHhAhPvX71MiOSTdR4S9lykVVq3iOapQBhoSCS85YVJBVx2nokgJ34MdT/vva5wI4syatMsLxKkocUzCnycP3nApECglPFrqAxxVUOWoQh1UoxA0BAkZckEkYGX8ymO8IOHRUiM86iIRZYZNdRGCkKBApSlB8PtgRY98pA200PtqoB5t0A/M+pMC5D9eONSYIMaXADnGfhnQF2TpgXN8bgUzee/eJhVZntm1gnj/vtdCy/2ueiG1dto7QEMtTPN/bo10WWKrbWhysKtHzFO/dC/XDN+wyPwB16x6cP0SpuKs7RP8PS0i46I0rJsN/o/PcPb8f8y5l0TFFMuGZUx3UiZlKDFeUGGcKpVYY0IZmonHBlvbCkPG7DPbsL2wdFNne8nmnYVdAdUa2cY3lDaoaM3Ep1fZBeX0ZoYtqqsOXtCengLHZb1danh389Gkf6mGr5tS2bCscjr+ONW+x77VLimTol0pOdSkero9VjUcFI6oZqqdkDgwZjPGBzLVEKvh0F7CP+lr8JMeEg+Hjwwf6WLtT+ybrZsWqDmUSrbS12yI6teW1wmZYgNHXH0l5ZlyB7UFTX6LZ+rpDVH8kB5O8GwqCgqNLPH3ro49F3EqM6Z/PKqgWoxM6M88zYZW+r/1oYlmii5ujQl9CtNfXwfcIEhM/izwq9AI/avMsi8BvpWvMwT47nXiETTLZ9Y23QA0SCD4hPg3CQyNOQgVmMb4Cu80HZ5VIO8qDZ7RDc8kQrNy4oyg0SEeBL2VDGBFVkHSgYsQAWvTYU+dBn1aVelWoE6TBo16sUBZA2/o/STy6bu5uQ==) format('woff2');}
+</style>
+
+<rect x="1" y="1" width="184" height="50" rx="8" fill="url(#lacq)" stroke="#5F9EA0" stroke-width="1.3" stroke-opacity=".8"/>
+<rect x="4.5" y="4.5" width="177" height="43" rx="5.5" fill="none" stroke="#8FD0D2" stroke-width="0.6" stroke-opacity=".28"/>
+<rect x="175" y="8" width="4" height="4" rx="1" fill="#D64C3F" opacity=".9"/>
+<g transform="translate(22 14)" fill="#8FD0D2"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.13c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></g>
+<line x1="54" y1="14" x2="54" y2="38" stroke="#5F9EA0" stroke-width="0.9" stroke-opacity=".45"/>
+<text x="119" y="31" text-anchor="middle" font-family="Cinzel" font-size="15.5" letter-spacing="3.0" fill="#EFF3F6">GITHUB</text>
+</svg>
